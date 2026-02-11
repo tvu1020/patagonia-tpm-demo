@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Patagonia Product Technology Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        fontFamily: {
+          sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+        },
+        extend: {
+          colors: {
+            pat: {
+              // Patagonia.com inspired palette
+              black: '#000000',
+              charcoal: '#1a1a1a',
+              dark: '#2d2d2d',
+              gray: '#6b6b6b',
+              lightgray: '#a0a0a0',
+              border: '#e5e5e5',
+              bg: '#f7f7f7',
+              white: '#ffffff',
+              // Fitz Roy mountain accent colors
+              blue: '#1059ab',
+              skyblue: '#84bcec',
+              purple: '#382075',
+              orange: '#fb6526',
+              peach: '#f9a971',
+              // Functional
+              sage: '#4a7c59',
+              red: '#c0392b',
+              amber: '#d4820a',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; }
+  </style>
+</head>
+<body class="bg-white">
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
